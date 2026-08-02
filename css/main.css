@@ -140,6 +140,7 @@ header{position:sticky;top:0;z-index:100;background:var(--white);border-bottom:1
 @media(max-width:520px){.why-grid{grid-template-columns:1fr;}}
 .why-item{background:var(--white);padding:30px 24px;transition:background .2s;}
 .why-item:hover{background:var(--gray-bg);}
+.why-item.why-cta-tile:hover{background:var(--red);}
 .why-item svg{width:28px;height:28px;color:var(--red);margin-bottom:16px;}
 .why-item h4{font-size:19px;color:var(--black);margin-bottom:8px;letter-spacing:.01em;}
 .why-item p{font-size:14px;color:var(--gray-mid);}
