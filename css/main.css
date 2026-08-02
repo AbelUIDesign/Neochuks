@@ -144,7 +144,7 @@ header{position:sticky;top:0;z-index:100;background:var(--white);border-bottom:1
 .why-item h4{font-size:19px;color:var(--black);margin-bottom:8px;letter-spacing:.01em;}
 .why-item p{font-size:14px;color:var(--gray-mid);}
 .why-cta-tile{display:flex;flex-direction:column;justify-content:center;background:var(--red);}
-.why-cta-text{color:#fff;font-family:var(--display);font-size:24px;text-transform:uppercase;font-weight:800;margin-bottom:14px;}
+.why-cta-text{color:#fff;font-family:var(--display);font-size:19px;text-transform:uppercase;font-weight:700;margin-bottom:14px;}
 .why-cta-btn{width:fit-content;}
 
 /* ===== REVIEWS ===== */
